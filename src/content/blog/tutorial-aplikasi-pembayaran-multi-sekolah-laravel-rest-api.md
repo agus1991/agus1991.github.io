@@ -625,6 +625,7 @@ Dengan selesainya **Bagian 5** ini, sistem pembayaran multi-sekolah yayasan kita
 * **[Bagian 3](/blog/tutorial-aplikasi-pembayaran-multi-sekolah-laravel-billing-transaksi)**: Mesin Billing Massal, Tarif Beasiswa Bertingkat, & Transaksi Kasir ACID (`lockForUpdate()`).
 * **[Bagian 4](/blog/tutorial-aplikasi-pembayaran-multi-sekolah-laravel-pdf-wa-dashboard)**: Kuitansi PDF Resmi, Antrean Asynchronous WhatsApp Gateway, & Dasbor Eksekutif Yayasan.
 * **Bagian 5 (Artikel Ini)**: Lapisan **RESTful API Stateless** berstandar produksi dengan Laravel Sanctum, API Resources, dan integrasi klien mobile/eksternal.
+* **[Bagian 6 (Lanjutan — Klien Mobile Framework7)](/blog/tutorial-aplikasi-pembayaran-multi-sekolah-framework7-mobile)**: Membangun aplikasi mobile hibrida Android, iOS, dan PWA menggunakan Framework7 v8 yang mengonsumsi endpoint `/api/v1` secara langsung.
 
 Arsitektur yang terpisah secara bersih (*decoupled*) ini kini siap dikonsumsi oleh aplikasi Android/iOS wali murid, diintegrasikan dengan SIAKAD kampus/sekolah, maupun dihubungkan ke berbagai kanal *Payment Gateway* modern.
 

@@ -1,0 +1,181 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0a101d"/>
+      <stop offset="50%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e1b4b"/>
+    </linearGradient>
+
+    <linearGradient id="primaryGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ee350f"/>
+      <stop offset="100%" stop-color="#f97316"/>
+    </linearGradient>
+
+    <linearGradient id="cardGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1e293b" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#0f172a" stop-opacity="0.98"/>
+    </linearGradient>
+
+    <filter id="cardShadow" x="-10%" y="-10%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="16" stdDeviation="24" flood-color="#000000" flood-opacity="0.5"/>
+    </filter>
+
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#334155" stroke-width="0.75" stroke-opacity="0.25"/>
+    </pattern>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="630" fill="url(#bgGrad)"/>
+  <rect width="1200" height="630" fill="url(#grid)"/>
+
+  <!-- Left Column: Editorial Information (x=80 to x=600) -->
+  <g transform="translate(80, 0)">
+    <!-- Series Badge -->
+    <g transform="translate(0, 110)">
+      <rect width="295" height="32" rx="16" fill="#1e293b" stroke="#f97316" stroke-width="1.2"/>
+      <circle cx="16" cy="16" r="5" fill="#fb923c"/>
+      <text x="30" y="21" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="700" fill="#fdba74" letter-spacing="1.2">
+        MOBILE CLIENT • PART 6
+      </text>
+    </g>
+
+    <!-- Main Title (2 Lines) -->
+    <text x="0" y="195" font-family="'Playfair Display', Georgia, serif" font-size="34" font-weight="800" fill="#f8fafc" letter-spacing="-0.5">
+      Aplikasi Mobile Framework7
+    </text>
+    <text x="0" y="242" font-family="'Playfair Display', Georgia, serif" font-size="34" font-weight="800" fill="#fb923c" letter-spacing="-0.5">
+      &amp; Konsumsi RESTful API Laravel
+    </text>
+
+    <!-- Subtitle (2 Lines) -->
+    <text x="0" y="295" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="16" font-weight="400" fill="#94a3b8" letter-spacing="0.2">
+      Membangun klien Android, iOS, &amp; PWA hibrida untuk
+    </text>
+    <text x="0" y="322" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="16" font-weight="400" fill="#94a3b8" letter-spacing="0.2">
+      wali murid &amp; kasir lapangan terintegrasi Sanctum API.
+    </text>
+
+    <!-- Meta Information Pills -->
+    <g transform="translate(0, 365)">
+      <rect x="0" y="0" width="115" height="26" rx="6" fill="#f97316" fill-opacity="0.15" stroke="#f97316" stroke-width="1"/>
+      <text x="12" y="17" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="11" font-weight="700" fill="#fdba74">
+        Framework7 v8
+      </text>
+
+      <rect x="125" y="0" width="105" height="26" rx="6" fill="#3b82f6" fill-opacity="0.15" stroke="#3b82f6" stroke-width="1"/>
+      <text x="137" y="17" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="11" font-weight="600" fill="#93c5fd">
+        Dom7 &amp; PWA
+      </text>
+
+      <rect x="240" y="0" width="120" height="26" rx="6" fill="#10b981" fill-opacity="0.15" stroke="#10b981" stroke-width="1"/>
+      <text x="252" y="17" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="11" font-weight="600" fill="#6ee7b7">
+        Sanctum Client
+      </text>
+
+      <rect x="370" y="0" width="105" height="26" rx="6" fill="#8b5cf6" fill-opacity="0.15" stroke="#8b5cf6" stroke-width="1"/>
+      <text x="382" y="17" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="11" font-weight="600" fill="#c4b5fd">
+        Capacitor
+      </text>
+    </g>
+
+    <!-- Author & Reading Meta -->
+    <g transform="translate(0, 425)">
+      <circle cx="18" cy="18" r="18" fill="#f97316" fill-opacity="0.2"/>
+      <text x="12" y="23" font-family="Georgia, serif" font-size="16" font-weight="bold" fill="#fb923c">A</text>
+      
+      <text x="46" y="16" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="13" font-weight="700" fill="#e2e8f0">
+        Agus Sifaunajah, M.Kom.
+      </text>
+      <text x="46" y="32" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="11" fill="#64748b">
+        Sistem Informasi &amp; Rekayasa Perangkat Lunak • 20 Menit Baca
+      </text>
+    </g>
+
+    <!-- Episode Highlight Footer -->
+    <g transform="translate(0, 485)">
+      <rect width="505" height="42" rx="8" fill="#1e293b" fill-opacity="0.6" stroke="#334155" stroke-width="1"/>
+      <text x="18" y="26" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12" font-weight="600" fill="#cbd5e1">
+        Seri Lengkap: MySQL • Eloquent • ACID • PDF/WA • REST API • Mobile
+      </text>
+      <text x="472" y="26" font-family="sans-serif" font-size="14" fill="#fb923c">→</text>
+    </g>
+  </g>
+
+  <!-- Right Column: Mobile App Mockup Card (translate(815, 75), w=275, h=480) -->
+  <g transform="translate(815, 75)" filter="url(#cardShadow)">
+    <!-- Phone Outer Frame -->
+    <rect width="275" height="480" rx="34" fill="#090d16" stroke="#475569" stroke-width="3"/>
+    <!-- Phone Screen -->
+    <rect x="10" y="10" width="255" height="460" rx="26" fill="url(#cardGrad)"/>
+    <!-- Notch / Dynamic Island -->
+    <rect x="92" y="18" width="90" height="18" rx="9" fill="#020617"/>
+
+    <!-- App Navbar -->
+    <rect x="10" y="42" width="255" height="42" fill="#0f172a"/>
+    <text x="24" y="68" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="13" font-weight="700" fill="#f8fafc">
+      Tagihan Siswa • SMP-IT
+    </text>
+    <circle cx="242" cy="63" r="10" fill="#10b981" fill-opacity="0.2"/>
+    <circle cx="242" cy="63" r="4" fill="#10b981"/>
+
+    <!-- Student Info Banner -->
+    <g transform="translate(22, 98)">
+      <rect width="231" height="60" rx="10" fill="#1e293b" stroke="#334155" stroke-width="1"/>
+      <text x="12" y="22" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="11" font-weight="700" fill="#e2e8f0">
+        Ridwan Kamil (NIS: SMP-2001)
+      </text>
+      <text x="12" y="42" font-family="monospace" font-size="10" fill="#38bdf8">
+        GET /v1/students/SMP-2001/bills
+      </text>
+    </g>
+
+    <!-- Bill Item 1 (Selected) -->
+    <g transform="translate(22, 172)">
+      <rect width="231" height="70" rx="10" fill="#1e293b" stroke="#fb923c" stroke-width="1.5"/>
+      <rect x="12" y="14" width="16" height="16" rx="4" fill="#f97316"/>
+      <text x="16" y="26" font-family="sans-serif" font-size="11" font-weight="bold" fill="#ffffff">✓</text>
+      <text x="36" y="26" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="12" font-weight="700" fill="#f8fafc">
+        Uang Gedung (Cicilan)
+      </text>
+      <text x="36" y="48" font-family="monospace" font-size="12" font-weight="700" fill="#fdba74">
+        Rp 400.000
+      </text>
+      <text x="165" y="48" font-family="sans-serif" font-size="10" fill="#94a3b8">
+        partial
+      </text>
+    </g>
+
+    <!-- Bill Item 2 (Selected) -->
+    <g transform="translate(22, 254)">
+      <rect width="231" height="70" rx="10" fill="#1e293b" stroke="#10b981" stroke-width="1.5"/>
+      <rect x="12" y="14" width="16" height="16" rx="4" fill="#10b981"/>
+      <text x="16" y="26" font-family="sans-serif" font-size="11" font-weight="bold" fill="#ffffff">✓</text>
+      <text x="36" y="26" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="12" font-weight="700" fill="#f8fafc">
+        SPP Bulan November
+      </text>
+      <text x="36" y="48" font-family="monospace" font-size="12" font-weight="700" fill="#6ee7b7">
+        Rp 200.000
+      </text>
+      <text x="172" y="48" font-family="sans-serif" font-size="10" fill="#94a3b8">
+        unpaid
+      </text>
+    </g>
+
+    <!-- Total & Action Button -->
+    <g transform="translate(22, 342)">
+      <rect width="231" height="44" rx="8" fill="#0f172a" stroke="#334155" stroke-width="1"/>
+      <text x="12" y="26" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="11" fill="#94a3b8">
+        Total Bayar:
+      </text>
+      <text x="122" y="27" font-family="monospace" font-size="13" font-weight="800" fill="#38bdf8">
+        Rp 600.000
+      </text>
+
+      <rect x="0" y="56" width="231" height="42" rx="10" fill="url(#primaryGrad)"/>
+      <text x="58" y="82" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="12" font-weight="800" fill="#ffffff">
+        PROSES BAYAR (API)
+      </text>
+    </g>
+  </g>
+</svg>

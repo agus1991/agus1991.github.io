@@ -612,6 +612,7 @@ With the completion of **Part 5**, our multi-school payment system has evolved i
 * **[Part 3](/en/blog/multi-school-payment-system-laravel-billing-engine-acid-payments-part-3)**: Mass Billing Engine, Cascading Scholarship Rates, & ACID Cashier Transactions (`lockForUpdate()`).
 * **[Part 4](/en/blog/multi-school-payment-system-laravel-pdf-whatsapp-dashboard-part-4)**: Accounting PDF Receipts, Asynchronous WhatsApp Queues, & Executive Dashboards.
 * **Part 5 (This Article)**: Production-ready **Stateless RESTful API** powered by Laravel Sanctum, API Resources, and multi-platform integration.
+* **[Part 6 (Next — Framework7 Mobile Client)](/en/blog/multi-school-payment-system-framework7-hybrid-mobile-client-part-6)**: Building a cross-platform Android, iOS, and PWA mobile client with Framework7 v8 consuming the `/api/v1` endpoints directly.
 
 This cleanly decoupled architecture is now ready to power native/hybrid guardian mobile applications, integrate seamlessly with external academic portals, and connect to modern payment gateways.
 

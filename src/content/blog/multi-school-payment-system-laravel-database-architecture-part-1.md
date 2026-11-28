@@ -417,6 +417,7 @@ The MySQL relational foundation completed here in Part 1 sets the stage for impl
 * **Part 3 (Available)**: [Billing Generation Engine, Scholarship Rates, and ACID Cashier Transactions](/en/blog/multi-school-payment-system-laravel-billing-engine-acid-payments-part-3) — Developing `BillingService`, cascading rate resolvers, and installment cashier workflows.
 * **Part 4 (Available)**: [Dynamic PDF Receipts, WhatsApp Gateway Integration, and Executive Dashboards](/en/blog/multi-school-payment-system-laravel-pdf-whatsapp-dashboard-part-4) — Official accounting-grade PDF generation, asynchronous WhatsApp queues, and consolidated foundation telemetry.
 * **Part 5 (Available)**: [Stateless RESTful API Architecture, Laravel Sanctum, and Distributed Client Integration](/en/blog/multi-school-payment-system-laravel-restful-api-sanctum-part-5) — Exposing multi-school billing and settlement workflows via Bearer Tokens, API Resources, and Rate Limiting.
+* **Part 6 (Available)**: [Hybrid Mobile & PWA Client Using Framework7 and RESTful API Integration](/en/blog/multi-school-payment-system-framework7-hybrid-mobile-client-part-6) — Building a cross-platform Android, iOS, and PWA mobile client wired directly to the `/api/v1` endpoints.
 
 Execute the SQL script above in your local development environment to prepare for Part 2!
 

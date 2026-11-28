@@ -417,6 +417,7 @@ Perancangan basis data MySQL yang kita selesaikan pada Bagian 1 ini adalah batu 
 * **Bagian 3 (Tersedia)**: [Billing Generation Engine, Tarif Beasiswa, dan Transaksi Kasir Pelunasan Cicilan](/blog/tutorial-aplikasi-pembayaran-multi-sekolah-laravel-billing-transaksi) — Pembangunan BillingService, cascading rate resolver, dan alur kasir pelunasan bertahap berbasis transaksi ACID.
 * **Bagian 4 (Tersedia)**: [Kuitansi PDF Dinamis, Integrasi WhatsApp Gateway, dan Dasbor Eksekutif Yayasan](/blog/tutorial-aplikasi-pembayaran-multi-sekolah-laravel-pdf-wa-dashboard) — Otomasi kuitansi PDF resmi berstandar akuntansi, antrean non-blocking WhatsApp, dan dasbor konsolidasi keuangan yayasan.
 * **Bagian 5 (Tersedia)**: [Arsitektur RESTful API, Laravel Sanctum, dan Integrasi Klien Terdistribusi](/blog/tutorial-aplikasi-pembayaran-multi-sekolah-laravel-rest-api) — Ekspose layanan pembayaran secara *stateless* melalui Bearer Token, API Resources, dan Rate Limiting.
+* **Bagian 6 (Tersedia)**: [Klien Mobile Hibrida & PWA Menggunakan Framework7 dan Konsumsi RESTful API](/blog/tutorial-aplikasi-pembayaran-multi-sekolah-framework7-mobile) — Membangun aplikasi Android, iOS, dan PWA untuk wali murid serta kasir lapangan terhubung ke endpoint `/api/v1`.
 
 Simpan dan eksekusi skrip SQL di atas pada lingkungan server lokal (Laragon/XAMPP/MySQL) Anda sebagai persiapan mengikuti episode berikutnya!
 
