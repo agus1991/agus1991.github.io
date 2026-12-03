@@ -1,0 +1,166 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0a0e17"/>
+      <stop offset="50%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#27120b"/>
+    </linearGradient>
+
+    <linearGradient id="rustGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f97316"/>
+      <stop offset="100%" stop-color="#ea580c"/>
+    </linearGradient>
+
+    <linearGradient id="cardGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1e293b" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#0f172a" stop-opacity="0.98"/>
+    </linearGradient>
+
+    <filter id="cardShadow" x="-10%" y="-10%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="16" stdDeviation="24" flood-color="#000000" flood-opacity="0.5"/>
+    </filter>
+
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#334155" stroke-width="0.75" stroke-opacity="0.25"/>
+    </pattern>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="630" fill="url(#bgGrad)"/>
+  <rect width="1200" height="630" fill="url(#grid)"/>
+
+  <!-- Left Column: Editorial Information (x=80 to x=600) -->
+  <g transform="translate(80, 0)">
+    <!-- Series Badge -->
+    <g transform="translate(0, 110)">
+      <rect width="305" height="32" rx="16" fill="#1e293b" stroke="#f97316" stroke-width="1.2"/>
+      <circle cx="16" cy="16" r="5" fill="#fb923c"/>
+      <text x="30" y="21" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="700" fill="#fdba74" letter-spacing="1.2">
+        SYSTEMS PROGRAMMING • 2006–2026
+      </text>
+    </g>
+
+    <!-- Main Title (2 Lines) -->
+    <text x="0" y="195" font-family="'Playfair Display', Georgia, serif" font-size="34" font-weight="800" fill="#f8fafc" letter-spacing="-0.5">
+      Evolusi Bahasa Rust (2026)
+    </text>
+    <text x="0" y="242" font-family="'Playfair Display', Georgia, serif" font-size="34" font-weight="800" fill="#fb923c" letter-spacing="-0.5">
+      &amp; Perspektif Masa Depan
+    </text>
+
+    <!-- Subtitle (2 Lines) -->
+    <text x="0" y="295" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="16" font-weight="400" fill="#94a3b8" letter-spacing="0.2">
+      Dari eksperimen Mozilla menuju standar keamanan
+    </text>
+    <text x="0" y="322" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="16" font-weight="400" fill="#94a3b8" letter-spacing="0.2">
+      memori kernel Linux, Android, cloud, &amp; era AI.
+    </text>
+
+    <!-- Meta Information Pills -->
+    <g transform="translate(0, 365)">
+      <rect x="0" y="0" width="115" height="26" rx="6" fill="#f97316" fill-opacity="0.15" stroke="#f97316" stroke-width="1"/>
+      <text x="12" y="17" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="11" font-weight="700" fill="#fdba74">
+        Rust 2024 Ed.
+      </text>
+
+      <rect x="125" y="0" width="115" height="26" rx="6" fill="#10b981" fill-opacity="0.15" stroke="#10b981" stroke-width="1"/>
+      <text x="137" y="17" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="11" font-weight="600" fill="#6ee7b7">
+        Memory Safe
+      </text>
+
+      <rect x="250" y="0" width="115" height="26" rx="6" fill="#3b82f6" fill-opacity="0.15" stroke="#3b82f6" stroke-width="1"/>
+      <text x="262" y="17" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="11" font-weight="600" fill="#93c5fd">
+        Linux Kernel
+      </text>
+
+      <rect x="375" y="0" width="105" height="26" rx="6" fill="#8b5cf6" fill-opacity="0.15" stroke="#8b5cf6" stroke-width="1"/>
+      <text x="387" y="17" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="11" font-weight="600" fill="#c4b5fd">
+        Wasm &amp; AI
+      </text>
+    </g>
+
+    <!-- Author & Reading Meta -->
+    <g transform="translate(0, 425)">
+      <circle cx="18" cy="18" r="18" fill="#f97316" fill-opacity="0.2"/>
+      <text x="12" y="23" font-family="Georgia, serif" font-size="16" font-weight="bold" fill="#fb923c">A</text>
+      
+      <text x="46" y="16" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="13" font-weight="700" fill="#e2e8f0">
+        Agus Sifaunajah, M.Kom.
+      </text>
+      <text x="46" y="32" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="11" fill="#64748b">
+        Arsitektur Sistem &amp; Keamanan Siber • 20 Menit Baca
+      </text>
+    </g>
+
+    <!-- Episode Highlight Footer -->
+    <g transform="translate(0, 485)">
+      <rect width="505" height="42" rx="8" fill="#1e293b" fill-opacity="0.6" stroke="#334155" stroke-width="1"/>
+      <text x="18" y="26" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12" font-weight="600" fill="#cbd5e1">
+        Ownership • Borrow Checker • Async Closures • Future Outlook
+      </text>
+      <text x="472" y="26" font-family="sans-serif" font-size="14" fill="#fb923c">→</text>
+    </g>
+  </g>
+
+  <!-- Right Column: Rust Architecture & Metrics Card (translate(770, 95), w=350, h=440) -->
+  <g transform="translate(770, 95)" filter="url(#cardShadow)">
+    <rect width="350" height="440" rx="16" fill="url(#cardGrad)" stroke="#334155" stroke-width="1.5"/>
+
+    <!-- Header Terminal Bar -->
+    <path d="M 0 16 C 0 7.16 7.16 0 16 0 L 334 0 C 342.84 0 350 7.16 350 16 L 350 46 L 0 46 Z" fill="#0f172a"/>
+    <circle cx="20" cy="23" r="5" fill="#ef4444"/>
+    <circle cx="36" cy="23" r="5" fill="#f59e0b"/>
+    <circle cx="52" cy="23" r="5" fill="#10b981"/>
+    <text x="76" y="27" font-family="monospace" font-size="11" font-weight="700" fill="#94a3b8">
+      rustc --edition=2024
+    </text>
+
+    <!-- Empirical Metric 1: Android Memory Safety -->
+    <g transform="translate(18, 62)">
+      <rect width="314" height="72" rx="8" fill="#1e293b" stroke="#10b981" stroke-width="1" stroke-opacity="0.5"/>
+      <text x="14" y="22" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="10" font-weight="700" fill="#6ee7b7" letter-spacing="0.6">
+        GOOGLE ANDROID EMPIRICAL BENCHMARK
+      </text>
+      <text x="14" y="45" font-family="monospace" font-size="16" font-weight="800" fill="#f8fafc">
+        1,000x Safer Density
+      </text>
+      <text x="14" y="63" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="10" fill="#94a3b8">
+        Memory bugs &lt; 20% • 4x lower rollback rate
+      </text>
+    </g>
+
+    <!-- Core Ownership Snippet -->
+    <g transform="translate(18, 148)">
+      <rect width="314" height="146" rx="8" fill="#090d16" stroke="#334155" stroke-width="1"/>
+      <text x="12" y="22" font-family="monospace" font-size="10" fill="#fb923c">async fn</text>
+      <text x="68" y="22" font-family="monospace" font-size="10" fill="#38bdf8">process_tx</text>
+      <text x="130" y="22" font-family="monospace" font-size="10" fill="#94a3b8">(tx: &amp;Tx) -&gt; Result&lt;()&gt; {</text>
+
+      <text x="24" y="44" font-family="monospace" font-size="10" fill="#64748b">// Zero GC, Compile-time Borrow Check</text>
+      <text x="24" y="64" font-family="monospace" font-size="10" fill="#fb923c">let</text>
+      <text x="48" y="64" font-family="monospace" font-size="10" fill="#f8fafc">guard = async || {</text>
+      <text x="36" y="84" font-family="monospace" font-size="10" fill="#6ee7b7">verify_ledger</text>
+      <text x="116" y="84" font-family="monospace" font-size="10" fill="#94a3b8">(tx).await</text>
+      <text x="24" y="104" font-family="monospace" font-size="10" fill="#f8fafc">};</text>
+      <text x="24" y="124" font-family="monospace" font-size="10" fill="#f8fafc">guard().await</text>
+      <text x="12" y="138" font-family="monospace" font-size="10" fill="#94a3b8">}</text>
+    </g>
+
+    <!-- Timeline Pillars -->
+    <g transform="translate(18, 308)">
+      <rect width="314" height="112" rx="8" fill="#1e293b" fill-opacity="0.7" stroke="#f97316" stroke-width="1" stroke-opacity="0.4"/>
+      <text x="14" y="22" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="10" font-weight="700" fill="#fdba74" letter-spacing="0.6">
+        TRAJEKTORI RUST 2026 &amp; MASA DEPAN
+      </text>
+      <text x="14" y="44" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="11" fill="#e2e8f0">
+        • 2015–2021: v1.0 &amp; Rust Foundation
+      </text>
+      <text x="14" y="64" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="11" fill="#e2e8f0">
+        • 2022–2025: Linux Kernel &amp; Rust 2024 Ed.
+      </text>
+      <text x="14" y="84" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="11" fill="#38bdf8">
+        • 2026+: Polonius, Wasm Edge, &amp; AI Infra
+      </text>
+    </g>
+  </g>
+</svg>
