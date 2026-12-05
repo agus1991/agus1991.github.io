@@ -1,0 +1,180 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#07111e"/>
+      <stop offset="50%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#0d2626"/>
+    </linearGradient>
+
+    <linearGradient id="emeraldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#10b981"/>
+      <stop offset="100%" stop-color="#059669"/>
+    </linearGradient>
+
+    <linearGradient id="cardGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1e293b" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#0f172a" stop-opacity="0.98"/>
+    </linearGradient>
+
+    <filter id="cardShadow" x="-10%" y="-10%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="16" stdDeviation="24" flood-color="#000000" flood-opacity="0.5"/>
+    </filter>
+
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#334155" stroke-width="0.75" stroke-opacity="0.25"/>
+    </pattern>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="630" fill="url(#bgGrad)"/>
+  <rect width="1200" height="630" fill="url(#grid)"/>
+
+  <!-- Left Column: Editorial Information (x=80 to x=600) -->
+  <g transform="translate(80, 0)">
+    <!-- Series Badge -->
+    <g transform="translate(0, 110)">
+      <rect width="315" height="32" rx="16" fill="#1e293b" stroke="#10b981" stroke-width="1.2"/>
+      <circle cx="16" cy="16" r="5" fill="#10b981"/>
+      <text x="30" y="21" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="700" fill="#6ee7b7" letter-spacing="1.2">
+        NETWORK ARCHITECTURE • FOUNDATIONS
+      </text>
+    </g>
+
+    <!-- Main Title (2 Lines) -->
+    <text x="0" y="195" font-family="'Playfair Display', Georgia, serif" font-size="34" font-weight="800" fill="#f8fafc" letter-spacing="-0.5">
+      Mengenal Topologi Jaringan
+    </text>
+    <text x="0" y="242" font-family="'Playfair Display', Georgia, serif" font-size="34" font-weight="800" fill="#10b981" letter-spacing="-0.5">
+      &amp; Perspektif Masa Depan
+    </text>
+
+    <!-- Subtitle (2 Lines) -->
+    <text x="0" y="295" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="16" font-weight="400" fill="#94a3b8" letter-spacing="0.2">
+      Dari Bus, Star, Ring, dan Mesh menuju arsitektur
+    </text>
+    <text x="0" y="322" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="16" font-weight="400" fill="#94a3b8" letter-spacing="0.2">
+      SD-WAN, Spine-Leaf AI, &amp; Zero Trust Overlay.
+    </text>
+
+    <!-- Meta Information Pills -->
+    <g transform="translate(0, 365)">
+      <rect x="0" y="0" width="110" height="26" rx="6" fill="#10b981" fill-opacity="0.15" stroke="#10b981" stroke-width="1"/>
+      <text x="12" y="17" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="11" font-weight="700" fill="#6ee7b7">
+        Star &amp; Mesh
+      </text>
+
+      <rect x="120" y="0" width="105" height="26" rx="6" fill="#38bdf8" fill-opacity="0.15" stroke="#38bdf8" stroke-width="1"/>
+      <text x="132" y="17" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="11" font-weight="600" fill="#7dd3fc">
+        SDN / SD-WAN
+      </text>
+
+      <rect x="235" y="0" width="110" height="26" rx="6" fill="#8b5cf6" fill-opacity="0.15" stroke="#8b5cf6" stroke-width="1"/>
+      <text x="247" y="17" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="11" font-weight="600" fill="#c4b5fd">
+        Spine-Leaf AI
+      </text>
+
+      <rect x="355" y="0" width="105" height="26" rx="6" fill="#f59e0b" fill-opacity="0.15" stroke="#f59e0b" stroke-width="1"/>
+      <text x="367" y="17" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="11" font-weight="600" fill="#fcd34d">
+        Zero Trust
+      </text>
+    </g>
+
+    <!-- Author & Reading Meta -->
+    <g transform="translate(0, 425)">
+      <circle cx="18" cy="18" r="18" fill="#10b981" fill-opacity="0.2"/>
+      <text x="12" y="23" font-family="Georgia, serif" font-size="16" font-weight="bold" fill="#10b981">A</text>
+      
+      <text x="46" y="16" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="13" font-weight="700" fill="#e2e8f0">
+        Agus Sifaunajah, M.Kom.
+      </text>
+      <text x="46" y="32" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="11" fill="#64748b">
+        Jaringan Komputer &amp; Infrastruktur • 20 Menit Baca
+      </text>
+    </g>
+
+    <!-- Episode Highlight Footer -->
+    <g transform="translate(0, 485)">
+      <rect width="505" height="42" rx="8" fill="#1e293b" fill-opacity="0.6" stroke="#334155" stroke-width="1"/>
+      <text x="18" y="26" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12" font-weight="600" fill="#cbd5e1">
+        Topologi Fisik vs Logis • VLAN • Spine-Leaf • Intent-Based Net
+      </text>
+      <text x="472" y="26" font-family="sans-serif" font-size="14" fill="#10b981">→</text>
+    </g>
+  </g>
+
+  <!-- Right Column: Visual Topology Diagram Card (translate(770, 95), w=350, h=440) -->
+  <g transform="translate(770, 95)" filter="url(#cardShadow)">
+    <rect width="350" height="440" rx="16" fill="url(#cardGrad)" stroke="#334155" stroke-width="1.5"/>
+
+    <!-- Header Bar -->
+    <path d="M 0 16 C 0 7.16 7.16 0 16 0 L 334 0 C 342.84 0 350 7.16 350 16 L 350 46 L 0 46 Z" fill="#0f172a"/>
+    <circle cx="20" cy="23" r="5" fill="#ef4444"/>
+    <circle cx="36" cy="23" r="5" fill="#f59e0b"/>
+    <circle cx="52" cy="23" r="5" fill="#10b981"/>
+    <text x="76" y="27" font-family="monospace" font-size="11" font-weight="700" fill="#94a3b8">
+      TOPOLOGY EVOLUTION MAP
+    </text>
+
+    <!-- Graphic 1: Spine-Leaf / Mesh Visual Nodes -->
+    <g transform="translate(18, 64)">
+      <rect width="314" height="170" rx="10" fill="#090d16" stroke="#334155" stroke-width="1"/>
+      <text x="14" y="24" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="10" font-weight="700" fill="#6ee7b7" letter-spacing="0.6">
+        SPINE-LEAF (CLOS) &amp; MESH FABRIC
+      </text>
+
+      <!-- Connections Spine to Leaf -->
+      <line x1="95" y1="58" x2="55" y2="128" stroke="#38bdf8" stroke-width="1.5" stroke-opacity="0.6"/>
+      <line x1="95" y1="58" x2="157" y2="128" stroke="#38bdf8" stroke-width="1.5" stroke-opacity="0.6"/>
+      <line x1="95" y1="58" x2="259" y2="128" stroke="#38bdf8" stroke-width="1.5" stroke-opacity="0.6"/>
+
+      <line x1="219" y1="58" x2="55" y2="128" stroke="#10b981" stroke-width="1.5" stroke-opacity="0.6"/>
+      <line x1="219" y1="58" x2="157" y2="128" stroke="#10b981" stroke-width="1.5" stroke-opacity="0.6"/>
+      <line x1="219" y1="58" x2="259" y2="128" stroke="#10b981" stroke-width="1.5" stroke-opacity="0.6"/>
+
+      <!-- Spine Nodes -->
+      <rect x="65" y="42" width="60" height="24" rx="6" fill="#1e293b" stroke="#38bdf8" stroke-width="1.5"/>
+      <text x="77" y="58" font-family="monospace" font-size="10" font-weight="700" fill="#7dd3fc">SPINE-1</text>
+
+      <rect x="189" y="42" width="60" height="24" rx="6" fill="#1e293b" stroke="#10b981" stroke-width="1.5"/>
+      <text x="201" y="58" font-family="monospace" font-size="10" font-weight="700" fill="#6ee7b7">SPINE-2</text>
+
+      <!-- Leaf Nodes -->
+      <rect x="27" y="122" width="56" height="24" rx="6" fill="#1e293b" stroke="#8b5cf6" stroke-width="1.2"/>
+      <text x="36" y="138" font-family="monospace" font-size="10" fill="#c4b5fd">LEAF-A</text>
+
+      <rect x="129" y="122" width="56" height="24" rx="6" fill="#1e293b" stroke="#8b5cf6" stroke-width="1.2"/>
+      <text x="138" y="138" font-family="monospace" font-size="10" fill="#c4b5fd">LEAF-B</text>
+
+      <rect x="231" y="122" width="56" height="24" rx="6" fill="#1e293b" stroke="#8b5cf6" stroke-width="1.2"/>
+      <text x="240" y="138" font-family="monospace" font-size="10" fill="#c4b5fd">LEAF-C</text>
+    </g>
+
+    <!-- Physical vs Logical Box -->
+    <g transform="translate(18, 250)">
+      <rect width="314" height="86" rx="8" fill="#1e293b" stroke="#38bdf8" stroke-width="1" stroke-opacity="0.4"/>
+      <text x="14" y="22" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="10" font-weight="700" fill="#7dd3fc" letter-spacing="0.6">
+        PRINSIP UTAMA PRAKTISI
+      </text>
+      <text x="14" y="44" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="11" font-weight="700" fill="#f8fafc">
+        Topologi Fisik ≠ Topologi Logis
+      </text>
+      <text x="14" y="64" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="10" fill="#94a3b8">
+        Kabel fisik Star dapat diisolasi via VLAN &amp; SD-WAN
+      </text>
+    </g>
+
+    <!-- Bottom Future Outlook -->
+    <g transform="translate(18, 352)">
+      <rect width="314" height="68" rx="8" fill="#1e293b" fill-opacity="0.7" stroke="#f59e0b" stroke-width="1" stroke-opacity="0.4"/>
+      <text x="14" y="24" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="10" font-weight="700" fill="#fcd34d">
+        TRAJEKTORI MASA DEPAN:
+      </text>
+      <text x="14" y="44" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="10" fill="#cbd5e1">
+        • Intent-Based Networking (IBN) &amp; AIOps
+      </text>
+      <text x="14" y="59" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="10" fill="#cbd5e1">
+        • Zero Trust Micro-Segmentation &amp; LEO Mesh
+      </text>
+    </g>
+  </g>
+</svg>
