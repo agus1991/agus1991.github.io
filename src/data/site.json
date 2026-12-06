@@ -13,7 +13,7 @@
   "googleSiteVerification": "1G3CbH4heQP5rTs-iSL6E-v_c6tm_4FsLKCzY7FdEqw",
   "postsPerPage": 6,
   "adsense": {
-    "enabled": false,
+    "enabled": true,
     "client": "ca-pub-3654797992511234",
     "slotArticleTop": "",
     "slotArticleBottom": "",

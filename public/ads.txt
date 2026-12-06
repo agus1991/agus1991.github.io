@@ -6,10 +6,7 @@
 # ==============================================================================
 #
 # 1. GOOGLE ADSENSE (DIRECT):
-# Ketika akun Google AdSense Anda disetujui, aktifkan baris berikut dengan
-# mengganti 'pub-XXXXXXXXXXXXXXXX' dengan ID penayang (Publisher ID) asli Anda:
-#
-# google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0
+google.com, pub-3654797992511234, DIRECT, f08c47fec0942fa0
 #
 # 2. EZOIC INC. & ADSENSE MEDIATION (MCM):
 # Ezoic adalah Google Certified Publishing Partner (GCPP).
