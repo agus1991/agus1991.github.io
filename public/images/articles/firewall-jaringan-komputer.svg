@@ -1,0 +1,165 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090d16"/>
+      <stop offset="50%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#291015"/>
+    </linearGradient>
+
+    <linearGradient id="shieldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ef4444"/>
+      <stop offset="100%" stop-color="#dc2626"/>
+    </linearGradient>
+
+    <linearGradient id="cardGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1e293b" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#0f172a" stop-opacity="0.98"/>
+    </linearGradient>
+
+    <filter id="cardShadow" x="-10%" y="-10%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="16" stdDeviation="24" flood-color="#000000" flood-opacity="0.5"/>
+    </filter>
+
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#334155" stroke-width="0.75" stroke-opacity="0.25"/>
+    </pattern>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="630" fill="url(#bgGrad)"/>
+  <rect width="1200" height="630" fill="url(#grid)"/>
+
+  <!-- Left Column: Editorial Information (x=80 to x=600) -->
+  <g transform="translate(80, 0)">
+    <!-- Series Badge -->
+    <g transform="translate(0, 110)">
+      <rect width="310" height="32" rx="16" fill="#1e293b" stroke="#ef4444" stroke-width="1.2"/>
+      <circle cx="16" cy="16" r="5" fill="#ef4444"/>
+      <text x="30" y="21" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="700" fill="#fca5a5" letter-spacing="1.2">
+        NETWORK SECURITY • ARCHITECTURE
+      </text>
+    </g>
+
+    <!-- Main Title (2 Lines) -->
+    <text x="0" y="195" font-family="'Playfair Display', Georgia, serif" font-size="34" font-weight="800" fill="#f8fafc" letter-spacing="-0.5">
+      Firewall dalam Jaringan:
+    </text>
+    <text x="0" y="242" font-family="'Playfair Display', Georgia, serif" font-size="34" font-weight="800" fill="#f87171" letter-spacing="-0.5">
+      Stateful, NGFW, &amp; Zero Trust
+    </text>
+
+    <!-- Subtitle (2 Lines) -->
+    <text x="0" y="295" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="16" font-weight="400" fill="#94a3b8" letter-spacing="0.2">
+      Anatomi penyaringan paket, aturan chain RouterOS,
+    </text>
+    <text x="0" y="322" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="16" font-weight="400" fill="#94a3b8" letter-spacing="0.2">
+      mitigasi port terbuka, hingga era eBPF &amp; SASE.
+    </text>
+
+    <!-- Meta Information Pills -->
+    <g transform="translate(0, 365)">
+      <rect x="0" y="0" width="120" height="26" rx="6" fill="#ef4444" fill-opacity="0.15" stroke="#ef4444" stroke-width="1"/>
+      <text x="12" y="17" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="11" font-weight="700" fill="#fca5a5">
+        Stateful Filter
+      </text>
+
+      <rect x="130" y="0" width="95" height="26" rx="6" fill="#38bdf8" fill-opacity="0.15" stroke="#38bdf8" stroke-width="1"/>
+      <text x="142" y="17" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="11" font-weight="600" fill="#7dd3fc">
+        NGFW / DPI
+      </text>
+
+      <rect x="235" y="0" width="110" height="26" rx="6" fill="#10b981" fill-opacity="0.15" stroke="#10b981" stroke-width="1"/>
+      <text x="247" y="17" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="11" font-weight="600" fill="#6ee7b7">
+        RouterOS v7
+      </text>
+
+      <rect x="355" y="0" width="115" height="26" rx="6" fill="#8b5cf6" fill-opacity="0.15" stroke="#8b5cf6" stroke-width="1"/>
+      <text x="367" y="17" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="11" font-weight="600" fill="#c4b5fd">
+        eBPF &amp; ZTNA
+      </text>
+    </g>
+
+    <!-- Author & Reading Meta -->
+    <g transform="translate(0, 425)">
+      <circle cx="18" cy="18" r="18" fill="#ef4444" fill-opacity="0.2"/>
+      <text x="12" y="23" font-family="Georgia, serif" font-size="16" font-weight="bold" fill="#f87171">A</text>
+      
+      <text x="46" y="16" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="13" font-weight="700" fill="#e2e8f0">
+        Agus Sifaunajah, M.Kom.
+      </text>
+      <text x="46" y="32" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="11" fill="#64748b">
+        Keamanan Jaringan &amp; Infrastruktur • 20 Menit Baca
+      </text>
+    </g>
+
+    <!-- Episode Highlight Footer -->
+    <g transform="translate(0, 485)">
+      <rect width="505" height="42" rx="8" fill="#1e293b" fill-opacity="0.6" stroke="#334155" stroke-width="1"/>
+      <text x="18" y="26" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12" font-weight="600" fill="#cbd5e1">
+        Connection Tracking • Default Deny • Micro-Segmentation
+      </text>
+      <text x="472" y="26" font-family="sans-serif" font-size="14" fill="#f87171">→</text>
+    </g>
+  </g>
+
+  <!-- Right Column: Firewall Inspection Pipeline Card (translate(770, 95), w=350, h=440) -->
+  <g transform="translate(770, 95)" filter="url(#cardShadow)">
+    <rect width="350" height="440" rx="16" fill="url(#cardGrad)" stroke="#334155" stroke-width="1.5"/>
+
+    <!-- Header Bar -->
+    <path d="M 0 16 C 0 7.16 7.16 0 16 0 L 334 0 C 342.84 0 350 7.16 350 16 L 350 46 L 0 46 Z" fill="#0f172a"/>
+    <circle cx="20" cy="23" r="5" fill="#ef4444"/>
+    <circle cx="36" cy="23" r="5" fill="#f59e0b"/>
+    <circle cx="52" cy="23" r="5" fill="#10b981"/>
+    <text x="76" y="27" font-family="monospace" font-size="11" font-weight="700" fill="#94a3b8">
+      /ip/firewall/filter • PRINT
+    </text>
+
+    <!-- Rule 1: Accept Established/Related -->
+    <g transform="translate(18, 64)">
+      <rect width="314" height="66" rx="8" fill="#1e293b" stroke="#10b981" stroke-width="1" stroke-opacity="0.5"/>
+      <rect x="12" y="12" width="60" height="20" rx="4" fill="#059669" fill-opacity="0.25"/>
+      <text x="20" y="26" font-family="monospace" font-size="10" font-weight="700" fill="#34d399">ACCEPT</text>
+      <text x="82" y="26" font-family="monospace" font-size="11" font-weight="700" fill="#e2e8f0">established,related</text>
+      <text x="12" y="48" font-family="monospace" font-size="10" fill="#94a3b8">FastTrack / Stateful Conntrack</text>
+    </g>
+
+    <!-- Rule 2: Drop Invalid -->
+    <g transform="translate(18, 142)">
+      <rect width="314" height="66" rx="8" fill="#1e293b" stroke="#ef4444" stroke-width="1" stroke-opacity="0.5"/>
+      <rect x="12" y="12" width="60" height="20" rx="4" fill="#dc2626" fill-opacity="0.25"/>
+      <text x="26" y="26" font-family="monospace" font-size="10" font-weight="700" fill="#f87171">DROP</text>
+      <text x="82" y="26" font-family="monospace" font-size="11" font-weight="700" fill="#e2e8f0">connection-state=invalid</text>
+      <text x="12" y="48" font-family="monospace" font-size="10" fill="#94a3b8">Blokir paket anomali &amp; spoofing</text>
+    </g>
+
+    <!-- Rule 3: WireGuard / Trusted Only -->
+    <g transform="translate(18, 220)">
+      <rect width="314" height="66" rx="8" fill="#1e293b" stroke="#38bdf8" stroke-width="1" stroke-opacity="0.5"/>
+      <rect x="12" y="12" width="60" height="20" rx="4" fill="#0284c7" fill-opacity="0.25"/>
+      <text x="20" y="26" font-family="monospace" font-size="10" font-weight="700" fill="#7dd3fc">ACCEPT</text>
+      <text x="82" y="26" font-family="monospace" font-size="11" font-weight="700" fill="#e2e8f0">WireGuard &amp; Admin-IP</text>
+      <text x="12" y="48" font-family="monospace" font-size="10" fill="#94a3b8">Tutup port WinBox/SSH dari publik</text>
+    </g>
+
+    <!-- Rule 4: Default Deny Bottom -->
+    <g transform="translate(18, 304)">
+      <rect width="314" height="114" rx="8" fill="#090d16" stroke="#f59e0b" stroke-width="1" stroke-opacity="0.5"/>
+      <text x="14" y="24" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="10" font-weight="700" fill="#fcd34d" letter-spacing="0.6">
+        HUKUM EMAS FIREWALL: DEFAULT DENY
+      </text>
+      <text x="14" y="48" font-family="monospace" font-size="10" fill="#f87171">
+        chain=input in-interface=WAN action=drop
+      </text>
+      <text x="14" y="72" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="10" fill="#cbd5e1">
+        "Tolak semua trafik yang tidak diizinkan
+      </text>
+      <text x="14" y="88" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="10" fill="#cbd5e1">
+        secara eksplisit. Jangan pernah mengandalkan
+      </text>
+      <text x="14" y="104" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="10" fill="#cbd5e1">
+        keamanan port acak."
+      </text>
+    </g>
+  </g>
+</svg>
