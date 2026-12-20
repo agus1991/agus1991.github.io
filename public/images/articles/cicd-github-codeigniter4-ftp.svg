@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090d16"/>
+      <stop offset="55%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#172554"/>
+    </linearGradient>
+    <linearGradient id="accentOrange" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f97316"/>
+      <stop offset="100%" stop-color="#fb923c"/>
+    </linearGradient>
+    <linearGradient id="accentBlue" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#3b82f6"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+    <pattern id="gridPattern" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1e293b" stroke-width="0.7" opacity="0.45"/>
+    </pattern>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="630" fill="url(#bgGrad)"/>
+  <rect width="1200" height="630" fill="url(#gridPattern)"/>
+
+  <!-- Subtle Glows -->
+  <circle cx="930" cy="180" r="230" fill="#3b82f6" opacity="0.08"/>
+  <circle cx="180" cy="520" r="190" fill="#f97316" opacity="0.07"/>
+
+  <!-- Left Column: Editorial Content -->
+  <g transform="translate(64, 78)">
+    <!-- Category Pill -->
+    <rect x="0" y="0" width="230" height="32" rx="16" fill="#f97316" fill-opacity="0.14" stroke="#fb923c" stroke-width="1" stroke-opacity="0.55"/>
+    <circle cx="18" cy="16" r="4" fill="#fb923c"/>
+    <text x="32" y="21" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13" font-weight="700" fill="#fdba74" letter-spacing="1.2">DEVOPS &amp; CI/CD GUIDE</text>
+
+    <!-- Main Title -->
+    <text x="0" y="92" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="44" font-weight="800" fill="#f8fafc" letter-spacing="-0.8">CI/CD GitHub</text>
+    <text x="0" y="146" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="44" font-weight="800" fill="url(#accentOrange)" letter-spacing="-0.8">CodeIgniter 4</text>
+
+    <!-- Subtitle -->
+    <text x="0" y="196" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="19" font-weight="400" fill="#cbd5e1">Automasi Build Composer, Rewrite Path,</text>
+    <text x="0" y="224" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="19" font-weight="400" fill="#cbd5e1">dan Deploy ke Shared Hosting via FTP</text>
+
+    <!-- Key Badges -->
+    <g transform="translate(0, 266)">
+      <rect x="0" y="0" width="138" height="58" rx="10" fill="#111827" stroke="#334155" stroke-width="1.2"/>
+      <text x="14" y="24" font-family="monospace" font-size="12" font-weight="700" fill="#38bdf8">GitHub Actions</text>
+      <text x="14" y="44" font-family="system-ui, sans-serif" font-size="12" fill="#94a3b8">deploy.yml</text>
+
+      <rect x="150" y="0" width="138" height="58" rx="10" fill="#111827" stroke="#334155" stroke-width="1.2"/>
+      <text x="164" y="24" font-family="monospace" font-size="12" font-weight="700" fill="#fb923c">PHP 8.3 + CI4</text>
+      <text x="164" y="44" font-family="system-ui, sans-serif" font-size="12" fill="#94a3b8">Composer --no-dev</text>
+
+      <rect x="300" y="0" width="138" height="58" rx="10" fill="#111827" stroke="#334155" stroke-width="1.2"/>
+      <text x="314" y="24" font-family="monospace" font-size="12" font-weight="700" fill="#34d399">lftp Mirror</text>
+      <text x="314" y="44" font-family="system-ui, sans-serif" font-size="12" fill="#94a3b8">Secure Split Dir</text>
+    </g>
+
+    <!-- Divider -->
+    <line x1="0" y1="364" x2="438" y2="364" stroke="#1e293b" stroke-width="1.5"/>
+
+    <!-- Author Footer -->
+    <g transform="translate(0, 392)">
+      <rect x="0" y="0" width="44" height="44" rx="22" fill="#f97316" fill-opacity="0.2" stroke="#fb923c" stroke-width="1.5"/>
+      <text x="22" y="28" text-anchor="middle" font-family="system-ui, sans-serif" font-size="16" font-weight="800" fill="#fdba74">AS</text>
+      <text x="58" y="18" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#f1f5f9">Agus Sifaunajah (MAS-AGUS)</text>
+      <text x="58" y="38" font-family="system-ui, sans-serif" font-size="13" fill="#94a3b8">Academic &amp; Full-Stack Systems Practitioner</text>
+    </g>
+  </g>
+
+  <!-- Right Column: CI/CD Pipeline Diagram -->
+  <g transform="translate(560, 56)">
+    <rect x="0" y="0" width="576" height="518" rx="16" fill="#0b1120" fill-opacity="0.92" stroke="#1e293b" stroke-width="1.5"/>
+    <text x="24" y="34" font-family="monospace" font-size="13" font-weight="700" fill="#38bdf8">CI/CD PIPELINE: GITHUB ACTIONS -&gt; SHARED HOSTING</text>
+    <line x1="24" y1="48" x2="552" y2="48" stroke="#1e293b" stroke-width="1"/>
+
+    <!-- Step 1: Trigger -->
+    <g transform="translate(24, 66)">
+      <rect x="0" y="0" width="528" height="58" rx="10" fill="#131c31" stroke="#38bdf8" stroke-width="1.2"/>
+      <text x="18" y="24" font-family="monospace" font-size="12" font-weight="700" fill="#38bdf8">1. TRIGGER: git push origin [main | development]</text>
+      <text x="18" y="44" font-family="system-ui, sans-serif" font-size="12" fill="#cbd5e1">Otomatis memicu workflow pada runner ubuntu-latest</text>
+    </g>
+
+    <!-- Arrow Down -->
+    <line x1="288" y1="124" x2="288" y2="144" stroke="#38bdf8" stroke-width="2"/>
+    <polygon points="283,142 293,142 288,150" fill="#38bdf8"/>
+
+    <!-- Step 2: Build Environment -->
+    <g transform="translate(24, 152)">
+      <rect x="0" y="0" width="528" height="148" rx="10" fill="#131c31" stroke="#fb923c" stroke-width="1.2"/>
+      <text x="18" y="24" font-family="monospace" font-size="12" font-weight="700" fill="#fb923c">2. BUILD &amp; PREPARE (CI STAGE)</text>
+
+      <!-- 4 Mini Boxes -->
+      <rect x="18" y="38" width="238" height="42" rx="6" fill="#0f172a" stroke="#334155" stroke-width="1"/>
+      <text x="30" y="56" font-family="monospace" font-size="11" font-weight="700" fill="#e2e8f0">actions/checkout@v4</text>
+      <text x="30" y="72" font-family="system-ui, sans-serif" font-size="10" fill="#94a3b8">Ambil source code terbaru</text>
+
+      <rect x="272" y="38" width="238" height="42" rx="6" fill="#0f172a" stroke="#334155" stroke-width="1"/>
+      <text x="284" y="56" font-family="monospace" font-size="11" font-weight="700" fill="#e2e8f0">setup-php@v2 (PHP 8.3)</text>
+      <text x="284" y="72" font-family="system-ui, sans-serif" font-size="10" fill="#94a3b8">Ext: intl, mbstring, mysqli</text>
+
+      <rect x="18" y="92" width="238" height="42" rx="6" fill="#0f172a" stroke="#334155" stroke-width="1"/>
+      <text x="30" y="110" font-family="monospace" font-size="11" font-weight="700" fill="#34d399">composer install --no-dev</text>
+      <text x="30" y="126" font-family="system-ui, sans-serif" font-size="10" fill="#94a3b8">Optimize autoloader produksi</text>
+
+      <rect x="272" y="92" width="238" height="42" rx="6" fill="#0f172a" stroke="#334155" stroke-width="1"/>
+      <text x="284" y="110" font-family="monospace" font-size="11" font-weight="700" fill="#fbbf24">sed public/index.php</text>
+      <text x="284" y="126" font-family="system-ui, sans-serif" font-size="10" fill="#94a3b8">Arahkan ke ../audit_news/app</text>
+    </g>
+
+    <!-- Arrow Down -->
+    <line x1="288" y1="300" x2="288" y2="320" stroke="#34d399" stroke-width="2"/>
+    <polygon points="283,318 293,318 288,326" fill="#34d399"/>
+
+    <!-- Step 3: Deploy Split via lftp -->
+    <g transform="translate(24, 328)">
+      <rect x="0" y="0" width="528" height="166" rx="10" fill="#131c31" stroke="#10b981" stroke-width="1.2"/>
+      <text x="18" y="24" font-family="monospace" font-size="12" font-weight="700" fill="#34d399">3. DEPLOY VIA LFTP MIRROR (CD STAGE)</text>
+      <text x="18" y="42" font-family="system-ui, sans-serif" font-size="11" fill="#94a3b8">Kredensial aman dari GitHub Secrets (${{ secrets.FTP_* }})</text>
+
+      <!-- Left Folder: audit_news -->
+      <rect x="18" y="56" width="238" height="94" rx="8" fill="#0f172a" stroke="#3b82f6" stroke-width="1"/>
+      <text x="32" y="77" font-family="monospace" font-size="12" font-weight="700" fill="#7dd3fc">../audit_news/</text>
+      <text x="32" y="96" font-family="system-ui, sans-serif" font-size="11" fill="#cbd5e1">Core CI4: app/, system/, vendor/</text>
+      <text x="32" y="114" font-family="system-ui, sans-serif" font-size="11" fill="#94a3b8">Exclude: .git, tests/, public/, env</text>
+      <text x="32" y="136" font-family="monospace" font-size="10" fill="#34d399">Di luar webroot (Aman)</text>
+
+      <!-- Right Folder: public_html -->
+      <rect x="272" y="56" width="238" height="94" rx="8" fill="#0f172a" stroke="#f97316" stroke-width="1"/>
+      <text x="286" y="77" font-family="monospace" font-size="12" font-weight="700" fill="#fdba74">./public_html/</text>
+      <text x="286" y="96" font-family="system-ui, sans-serif" font-size="11" fill="#cbd5e1">Isi ./public: index.php, CSS, JS</text>
+      <text x="286" y="114" font-family="system-ui, sans-serif" font-size="11" fill="#94a3b8">Paths.php menunjuk ke audit_news</text>
+      <text x="286" y="136" font-family="monospace" font-size="10" fill="#fbbf24">Webroot Publik (HTTP)</text>
+    </g>
+  </g>
+</svg>
